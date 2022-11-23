@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Broken Link Scanner
  * Description:       Scans your published posts and pages for dead links in small background batches.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPBLS_VERSION', '1.0.0' );
+define( 'WPBLS_VERSION', '1.0.1' );
 define( 'WPBLS_RESULTS', 'wpbls_results' );
 define( 'WPBLS_QUEUE', 'wpbls_queue' );
 define( 'WPBLS_HOOK', 'wpbls_run_batch' );

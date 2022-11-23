@@ -31,7 +31,7 @@ add_filter( 'wpbls_post_types', fn( $types ) => array_merge( $types, array( 'pro
 ## Requirements
 
 - Requires: WordPress 5.8+, PHP 7.4+
-- Tested up to: WordPress 6.0
+- Tested up to: WordPress 6.1
 
 ## License
 
