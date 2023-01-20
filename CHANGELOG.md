@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2023-01-20
+
+- Fall back to GET when servers reject HEAD requests
+
 ## 1.0.2 - 2022-12-12
 
 - Add wpbls_post_types filter
