@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 - 2023-05-03
+
+- Tested with WordPress 6.2
+
 ## 1.0.3 - 2023-01-20
 
 - Fall back to GET when servers reject HEAD requests
