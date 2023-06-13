@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2023-06-13
+
+- Add weekly automatic rescan
+
 ## 1.0.4 - 2023-05-03
 
 - Tested with WordPress 6.2
