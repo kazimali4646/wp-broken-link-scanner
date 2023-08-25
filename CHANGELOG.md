@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2023-08-25
+
+- Treat 429 responses as rate-limited, not broken
+
 ## 1.1.1 - 2023-08-13
 
 - Tested with WordPress 6.3
