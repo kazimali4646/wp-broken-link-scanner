@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 - 2024-01-02
+
+- Resolve relative links against the site URL
+
 ## 1.1.3 - 2023-12-16
 
 - Tested with WordPress 6.4
