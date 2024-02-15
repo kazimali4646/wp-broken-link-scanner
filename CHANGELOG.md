@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 - 2024-02-15
+
+- Add CSV export
+
 ## 1.1.4 - 2024-01-02
 
 - Resolve relative links against the site URL
