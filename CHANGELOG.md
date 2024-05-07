@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 - 2024-05-07
+
+- Tested with WordPress 6.5
+
 ## 1.2.0 - 2024-02-15
 
 - Add CSV export
